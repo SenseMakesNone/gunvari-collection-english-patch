@@ -48,6 +48,10 @@ Directed and tested by Sense Makes None. AI (Claude) was used for the new transl
 
 Corrections are welcome, especially from Japanese speakers. Please open an issue.
 
+## Licence
+
+The code is under the [MIT licence](LICENSE), so you're free to reuse it. That doesn't cover the Sense Makes None logo and banner, the font (see `release/OFL.txt`), or anything belonging to Namco.
+
 ## Credits and legal
 
 The small in-game letters were redrawn from a typeface by IBM Corp. under the SIL Open Font License 1.1 (`release/OFL.txt`); they are not an official version of it. Menu pictures were drawn with Lato, Archivo Narrow, Montserrat, Almendra and Tahoma.

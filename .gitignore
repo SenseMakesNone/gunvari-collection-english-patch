@@ -1,0 +1,14 @@
+# Never commit discs, extracted game files or anything built from them
+*.iso
+*.bin
+*.BIN
+*.cue
+*.img
+*.xdelta
+*.zip
+*.exe
+*.pkl
+/work/
+/build/
+/docs/*.tsv
+__pycache__/
